@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akash07-e/DSA_/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/akash07-e/DSA_/tree/master/0209-minimum-size-subarray-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/akash07-e/DSA_/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/akash07-e/DSA_/tree/master/0268-missing-number) |
 | [0700-search-in-a-binary-search-tree](https://github.com/akash07-e/DSA_/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/akash07-e/DSA_/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0704-binary-search](https://github.com/akash07-e/DSA_/tree/master/0704-binary-search) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/akash07-e/DSA_/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/akash07-e/DSA_/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/akash07-e/DSA_/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/akash07-e/DSA_/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/akash07-e/DSA_/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/akash07-e/DSA_/tree/master/0322-coin-change) |
 | [0455-assign-cookies](https://github.com/akash07-e/DSA_/tree/master/0455-assign-cookies) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/akash07-e/DSA_/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/akash07-e/DSA_/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/akash07-e/DSA_/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/akash07-e/DSA_/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/akash07-e/DSA_/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/akash07-e/DSA_/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/akash07-e/DSA_/tree/master/1248-count-number-of-nice-subarrays) |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/akash07-e/DSA_/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/akash07-e/DSA_/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/akash07-e/DSA_/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/akash07-e/DSA_/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/akash07-e/DSA_/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/akash07-e/DSA_/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/akash07-e/DSA_/tree/master/0560-subarray-sum-equals-k) |
@@ -251,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/akash07-e/DSA_/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/akash07-e/DSA_/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/akash07-e/DSA_/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/akash07-e/DSA_/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/akash07-e/DSA_/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/akash07-e/DSA_/tree/master/0881-boats-to-save-people) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/akash07-e/DSA_/tree/master/0945-minimum-increment-to-make-array-unique) |
@@ -354,4 +359,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/akash07-e/DSA_/tree/master/0881-boats-to-save-people) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/akash07-e/DSA_/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
